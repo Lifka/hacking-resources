@@ -59,6 +59,7 @@
  * [pwndb](https://github.com/davidtavarez/pwndb): Search for leaked credentials.
  * [Social Catfish](https://socialcatfish.com/): Searching people.
  * [theHarvester](https://github.com/laramies/theHarvester): E-mails, subdomains and names Harvester - OSINT.
+ * [UserSearch](https://usersearch.com/): Username, email and phone research with premium data sources in one platform. Some username searches need no account; full access requires an account and premium data is paid.
  * [VerifyEmailAddress.org](http://verifyemailaddress.org/) 
 
 #### Email tracking tools
